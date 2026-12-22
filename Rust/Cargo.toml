@@ -1,4 +1,5 @@
 [package]
+default-run = "lab4"
 name = "lab4"
 version = "0.1.0"
 edition = "2021"
@@ -6,3 +7,7 @@ edition = "2021"
 [[bin]]
 name = "lab4"
 path = "main.rs"
+
+[[bin]]
+name = "race_rust"
+path = "task1/race.rs"
